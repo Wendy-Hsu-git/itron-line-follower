@@ -24,7 +24,6 @@ Led the 8th freshman end-of-term competition (developed rules, hosted the event,
     <td align="center" width="50%">
       <img width="100%" alt="race 2" src="https://github.com/user-attachments/assets/3638cf0f-95d5-470b-98fe-d3d93ae47502" />
       <br />
-
       <sub>Race 2: HC-05 mobile control &amp; ball-scoring area</sub>
     </td>
   </tr>
