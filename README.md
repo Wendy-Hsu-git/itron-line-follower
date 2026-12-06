@@ -1,1 +1,45 @@
-# itron-line-follower
+# NYCU iTron Robotics Club
+
+Member (Joined Oct 2023)
+
+## Arduino Vehicle Project
+
+* Built an Arduino vehicle with remote-control and autonomous line-following functions.
+* Used Arduino and EasyEDA for the circuit.
+
+## 8th Freshman End-of-Term Competition
+
+Led the 8th freshman end-of-term competition (developed rules, hosted the event, and assisted with instruction).
+
+* **Race 1:** Line following using IR sensors.
+* **Race 2:** Mobile control via HC-05 to move 3 balls into the box. Ball score varied by distance; final ranking was 40% ball score and 60% time (fastest and highest score won).
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img width="100%" alt="race 1" src="https://github.com/user-attachments/assets/abf449b7-7180-4013-9fad-cd00e63a1fc4" />
+      <br />
+      <sub>Race 1: IR line-following track</sub>
+    </td>
+    <td align="center" width="50%">
+      <img width="100%" alt="race 2" src="https://github.com/user-attachments/assets/f7c872b1-5706-40a3-bd76-c3b8660f5610" />
+      <br />
+      <sub>Race 2: HC-05 mobile control &amp; ball-scoring area</sub>
+    </td>
+  </tr>
+</table>
+
+## Open House
+
+<table>
+  <tr>
+    <td valign="top">
+      <p>Introduced our club and projects during Open House.</p>
+    </td>
+    <td align="center" width="340">
+      <img width="320" alt="itron Intro" src="https://github.com/user-attachments/assets/c81420d2-485e-40e9-bdb6-31cf87aa50ea" />
+      <br />
+      <sub>Open House</sub>
+    </td>
+  </tr>
+</table>
