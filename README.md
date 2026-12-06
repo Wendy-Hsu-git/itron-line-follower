@@ -22,8 +22,9 @@ Led the 8th freshman end-of-term competition (developed rules, hosted the event,
       <sub>Race 1: IR line-following track</sub>
     </td>
     <td align="center" width="50%">
-      <img width="100%" alt="race 2" src="https://github.com/user-attachments/assets/f7c872b1-5706-40a3-bd76-c3b8660f5610" />
+      <img width="100%" alt="race 2" src="https://github.com/user-attachments/assets/3638cf0f-95d5-470b-98fe-d3d93ae47502" />
       <br />
+
       <sub>Race 2: HC-05 mobile control &amp; ball-scoring area</sub>
     </td>
   </tr>
