@@ -29,6 +29,29 @@ Led the 8th freshman end-of-term competition (developed rules, hosted the event,
   </tr>
 </table>
 
+## Arduino and EasyEDA
+
+Designed the circuit schematic and custom 2-layer PCB in EasyEDA to replace messy breadboard wiring and improve reliability after the competition:
+
+* **System Integration:** Consolidated pin headers and power(18650 batteries) routing for the Arduino microcontroller, motor driver L298N, IR line-following sensors, and HC-05 Bluetooth module onto a single compact board.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img width="100%" alt="EasyEDA_circuit" src="https://github.com" />
+      <br />
+      <sub>EasyEDA circuit schematic</sub>
+    </td>
+    <td align="center" width="50%">
+      <img width="100%" alt="PCB" src="https://github.com" />
+      <br />
+      <sub>Custom PCB layout</sub>
+    </td>
+  </tr>
+</table>
+
+
+
 ## Open House
 
 <table>
