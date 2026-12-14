@@ -33,7 +33,7 @@ Led the 8th freshman end-of-term competition (developed rules, hosted the event,
 
 Designed the circuit schematic and custom 2-layer PCB in EasyEDA to replace messy breadboard wiring and improve reliability after the competition:
 
-* **System Integration:** Consolidated pin headers and power(18650 batteries & TT motors) routing for the Arduino microcontroller, motor driver L298N, IR line-following sensors, and HC-05 Bluetooth module onto a single compact board.
+* **System Integration:** Consolidated pin headers and power(18650 batteries & 2 TT motors) routing for the Arduino microcontroller, motor driver L298N, IR line-following sensors, and HC-05 Bluetooth module onto a single compact board.
 
 <table>
   <tr>
