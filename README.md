@@ -38,12 +38,12 @@ Designed the circuit schematic and custom 2-layer PCB in EasyEDA to replace mess
 <table>
   <tr>
     <td align="center" width="50%">
-      <img width="100%" alt="EasyEDA_circuit" src="https://github.com" />
+      <img width="100%" alt="EasyEDA_circuit" src="https://github.com/user-attachments/assets/e63ca1dc-16cd-46a2-8b4f-e3bda663dd78" />
       <br />
       <sub>EasyEDA circuit schematic</sub>
     </td>
     <td align="center" width="50%">
-      <img width="100%" alt="PCB" src="https://github.com" />
+      <img width="100%" alt="PCB" src="github.com/user-attachments/assets/8b45f166-82d7-4333-99d0-46dfd6582a23" />
       <br />
       <sub>Custom PCB layout</sub>
     </td>
